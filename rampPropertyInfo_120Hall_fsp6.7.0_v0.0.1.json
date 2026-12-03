@@ -4,7 +4,7 @@
       "motorControlModuleId": "module.middleware.motor_on_motor_control",
       "motorTunerModuleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
       "deviceSensorTypes": [
-        { "sensorTypeId": "120 Degree Control Hall Sensor" }
+        { "sensorTypeId": "120-degree conduction control with Hall sensor" }
       ]
     }
   }
