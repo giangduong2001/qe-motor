@@ -3,23 +3,23 @@
     {
       "variantSchema":  { "major": 1, "minorMin": 0, "minorMax": 0 },
       "registrySchema": { "major": 1, "minorMin": 0, "minorMax": 0 },
-      "scriptUrl": "<base>/GenerateVariantConfigurationFile_v0.0.2.py",
-      "variantTemplateUrl":  "<base>/ramp_variant_config.h.v1_test.tmpl",
-      "registryTemplateUrl": "<base>/ramp_instance_registry.c.v1_test.tmpl"
+      "scriptUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/GenerateVariantConfigurationFile_v0.0.2.py",
+      "variantTemplateUrl":  "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/ramp_variant_config.h.v1_test.tmpl",
+      "registryTemplateUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/ramp_instance_registry.c.v1_test.tmpl"
     },
     {
       "variantSchema":  { "major": 1, "minorMin": 1, "minorMax": 1 },
       "registrySchema": { "major": 1, "minorMin": 0, "minorMax": 0 },
-      "scriptUrl": "<base>/GenerateVariantConfigurationFile_v0.0.3.py",
-      "variantTemplateUrl":  "<base>/ramp_variant_config.h.v1_test.tmpl",
-      "registryTemplateUrl": "<base>/ramp_instance_registry.c.v1_test.tmpl"
+      "scriptUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/GenerateVariantConfigurationFile_v0.0.3.py",
+      "variantTemplateUrl":  "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/ramp_variant_config.h.v1_test.tmpl",
+      "registryTemplateUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/ramp_instance_registry.c.v1_test.tmpl"
     },
     {
       "variantSchema":  { "major": 1, "minorMin": 2, "minorMax": 2 },
       "registrySchema": { "major": 1, "minorMin": 0, "minorMax": 0 },
-      "scriptUrl": "<base>/GenerateVariantConfigurationFile_v0.0.2.py",
-      "variantTemplateUrl":  "<base>/ramp_variant_config.h.v1_test.tmpl",
-      "registryTemplateUrl": "<base>/ramp_instance_registry.c.v1_missing.tmpl"
+      "scriptUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/GenerateVariantConfigurationFile_v0.0.2.py",
+      "variantTemplateUrl":  "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/ramp_variant_config.h.v1_test.tmpl",
+      "registryTemplateUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/ramp_instance_registry.c.v1_missing.tmpl"
     }
   ]
 }
