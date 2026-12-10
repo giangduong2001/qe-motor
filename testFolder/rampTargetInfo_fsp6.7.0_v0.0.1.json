@@ -1,0 +1,59 @@
+{
+  "targetData": [
+    {
+      "algorithmModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
+      "sensorSelectInfo": {
+        "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
+        "propertyId": "module.middleware.motor_algorithm.sensor_select",
+        "interfaceKeyword": "module.middleware.motor_algorithm.requires"
+      },
+      "propertyInfos": [
+        {
+          "sensorModuleIds": [
+            "module.middleware.motor_sensor_on_motor_sensor_bemf",
+            "module.middleware.motor_sensor_on_motor_sensor_hall",
+            "module.middleware.motor_sensor_on_motor_sensor_bemf_hfi",
+            "module.middleware.motor_sensor_on_motor_sensor_afo"
+          ],
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_fsp6.7.0_v0.0.1.json",
+          "scriptUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPythonScript/changeControlMethodRampProject_v0.0.2.py"
+        }
+      ]
+    },
+    {
+      "algorithmModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc_fixed",
+      "sensorSelectInfo": {
+        "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc_fixed",
+        "propertyId": "module.middleware.motor_algorithm.sensor_select",
+        "interfaceKeyword": "module.middleware.motor_algorithm.requires"
+      },
+      "propertyInfos": [
+        {
+          "sensorModuleIds": [
+            "module.middleware.motor_sensor_on_motor_sensor_bemf_fixed",
+            "module.middleware.motor_sensor_on_motor_sensor_hall_fixed"
+          ],
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_fsp6.7.0_v0.0.1_RA2T1.json",
+          "scriptUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPythonScript/changeControlMethodRampProject_v0.0.2.py"
+        }
+      ]
+    },
+    {
+      "algorithmModuleId": "module.middleware.motor_algorithm_on_motor_120deg_hall",
+      "propertyInfos": [
+        {
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_120Hall_fsp6.7.0_v0.0.1.json"
+        }
+      ]
+    },
+    {
+      "algorithmModuleId": "module.middleware.motor_algorithm_on_motor_120deg_sensorless",
+      "propertyInfos": [
+        {
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_120Sensorless_fsp6.7.0_v0.0.1.json"
+        }
+      ]
+    }
+  ],
+  "variantInfoUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/testFolder/rampVariantInfo_v0.0.2.json"
+}
