@@ -59,7 +59,7 @@
   "compatibilityData": [
     {
       "compatibilityKeyword": "HighVoltage",
-      "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_HV_fsp6.7.0_v0.0.1.json"
+      "propertyInfoUrl": "https://raw.githubusercontent.com/giangduong2001/qe-motor/refs/heads/main/rampPropertyInfo_120Sensorless_fsp6.7.0_v0.0.1.json"
     }
   ]
 }
