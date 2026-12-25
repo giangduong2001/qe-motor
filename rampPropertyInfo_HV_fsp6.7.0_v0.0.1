@@ -1,0 +1,37 @@
+{
+  "deviceData": {
+    "RA6T2": {
+      "motorControlModuleId": "module.middleware.motor_on_motor_control",
+      "motorTunerModuleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
+      "deviceSensorTypes": [
+        {
+          "sensorTypeId": "Vector Control with Sensorless BEMF Observer",
+          "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
+          "moduleConfigs": [
+            {
+              "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
+              "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
+              "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
+              "properties": []
+            },
+            {
+              "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
+              "properties": [
+                {
+                  "propertyId": "module.middleware.motor_algorithm.sensor_select",
+                  "value": "module.middleware.motor_algorithm.sensor_select.slot1"
+                }
+              ]
+            }
+          ],
+          "macros": [
+            {
+              "macroDef": "MOTOR_SENSOR_1",
+              "macroValue": "MOTOR_SENSOR_BEMF"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
